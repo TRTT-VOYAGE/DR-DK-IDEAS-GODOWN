@@ -16,7 +16,7 @@ class SecretHygieneTests(unittest.TestCase):
         self.assertTrue(any(pattern.search(sample) for pattern in MODULE.PATTERNS))
 
     def test_detects_synthetic_private_key_header(self):
-        sample = "-----BEGIN PRIVATE KEY-----"
+        sample = ("-----" + "BEGIN PRIVATE KEY" + "-----")
         self.assertTrue(any(pattern.search(sample) for pattern in MODULE.PATTERNS))
 
     def test_does_not_flag_plain_idea_text(self):
