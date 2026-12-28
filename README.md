@@ -23,3 +23,15 @@ These six official hub artwork previews link directly to the corresponding hub's
 </div>
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## Repository identity — private operating boundary
+
+> **Repo Name:** TRTT-VOYAGE/DR-DK-IDEAS-GODOWN  
+> **Job:** Private ideas/research staging archive. The source-verified news-summary reader named above is a documented concept; this repository currently contains governance and hygiene tooling, not a verified running feed product.  
+> **Connects To:** README visual/navigation references to six hub repositories only; no API, shared-data, CI, deployment, or runtime integration is verified.  
+> **Input:** Owner-curated ideas, research notes, and source references, subject to the private provenance and review rules.  
+> **Output:** Private research records and candidate concepts; no live news feed, public catalogue, or automatic publication is verified.  
+> **Rule:** [TheRules — Owner-Governed GitOps Pipeline](https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/governance/OWNER-GOVERNED-GITOPS-PIPELINE.md) · [Private idea ingestion and provenance](docs/PRIVATE-IDEA-INGESTION-AND-PROVENANCE.md) · [Security policy](SECURITY.md)
+
+**Private operating register:** [Private Repository Registry](governance/private-fleet-registry.md). This register and all repository contents remain private; do not copy private ideas, source material, metadata, or records to public surfaces.
